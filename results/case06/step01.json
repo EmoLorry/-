@@ -1,0 +1,10 @@
+{
+    "candidate_vulnerability_type": "SQL Injection",
+    "statement_role": "Sink",
+    "target_entities": [
+        "sql_query"
+    ],
+    "local_analysis_reasoning": "cursor.execute() is a known sink for SQL injection when passed untrusted, unsanitized input. sql_query is an unvalidated parameter received directly by the function and used without escaping, parameterization, or validation in this context.",
+    "flow_scope": "interprocedural",
+    "analysis_kind": "taint"
+}

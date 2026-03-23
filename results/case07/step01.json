@@ -1,0 +1,10 @@
+{
+    "candidate_vulnerability_type": "Command Injection",
+    "statement_role": "Sink",
+    "target_entities": [
+        "validated_filename"
+    ],
+    "local_analysis_reasoning": "os.system() is a command execution sink; validated_filename is concatenated directly into the shell command string without escaping or sanitization; the parameter name suggests prior validation but no validation logic is present in the given context.",
+    "flow_scope": "interprocedural",
+    "analysis_kind": "taint"
+}

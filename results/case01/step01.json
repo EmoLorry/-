@@ -1,0 +1,10 @@
+{
+    "candidate_vulnerability_type": "NPD",
+    "statement_role": "Sink",
+    "target_entities": [
+        "obj"
+    ],
+    "local_analysis_reasoning": "obj 是 test1_get_object(False) 的返回值，其是否可能为 None 无法从当前 statement 判断；test1_foo() 被调用在 obj 上，若 obj 为 None 则触发 NPD。",
+    "flow_scope": "interprocedural",
+    "analysis_kind": "nullability"
+}

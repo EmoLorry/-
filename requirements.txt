@@ -1,0 +1,6 @@
+Package                  Version
+------------------------ -----------
+bandit                   1.9.4
+requests                 2.32.5
+z3-solver                4.15.4.0
+codeql                   2.23.2
